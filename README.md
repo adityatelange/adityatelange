@@ -10,6 +10,9 @@ I build practical security tools, automate workflows, explore vulnerabilities, a
 - ⭐ If you find my work useful, consider starring the repositories and sharing them with others.
 - 💖 Sponsor my open-source work on [Github Sponsors](https://github.com/sponsors/adityatelange) / [Ko-Fi](https://ko-fi.com/adityatelange)
 
+[![adityatelange on GitRanks: stars rank #43 in India · top 0.1%](https://gitranks.com/badge/user/adityatelange/rank.svg?scope=country)](https://gitranks.com/profile/adityatelange/country)
+[![adityatelange on GitRanks: stars rank #1,918 · top 0.5%](https://gitranks.com/badge/user/adityatelange/rank.svg)](https://gitranks.com/profile/adityatelange)
+
 ---
 
 ### 🛠️ Projects
